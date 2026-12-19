@@ -1,0 +1,9 @@
+DEZIGNZ PORTFOLIO
+
+1. Open my-portfolio.html to view your current website.
+2. Open about-editor.html to edit your website. Your uploaded website is already loaded.
+3. Change the About text, photo, typography or layout and check the live preview.
+4. Click Download website to save your updated HTML file.
+5. To edit again, open about-editor.html and choose Open saved website.
+
+Keep the editor and your latest downloaded website. Changes are local until you publish the website to a hosting service.
