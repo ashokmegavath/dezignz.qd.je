@@ -172,3 +172,10 @@ nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove(
 $('footer-top').textContent=(settings.backToTop||'Back to top')+' ↑';
 $('footer-text').textContent=(settings.footer||'© {year} {name}').replaceAll('{year}',String(new Date().getFullYear())).replaceAll('{name}',settings.name||'');
 window.addEventListener('hashchange',route);route();
+
+// GitHub Pages keeps the bundled artwork beside index.html.
+function imageUrl(value) {
+  const v = String(value || '').trim();
+  if (/^assets\/(?:projects-[1-9]-image-|clients-24-logo-|settings-logo-)[\w.-]+$/.test(v)) return v.slice(7);
+  return /^(data:image\/|https?:\/\/)/i.test(v) || (v.startsWith('assets/') && !v.includes('..')) ? v : '';
+}
