@@ -347,3 +347,21 @@ const portfolio = {
 
 // Show clients with uploaded logos first.
 portfolio.clients.sort((a, b) => Number(Boolean(b.logo)) - Number(Boolean(a.logo)));
+
+// Client showcase uses the supplied logo artwork.
+portfolio.clients = [
+  ['noma', 'Noma Gourmet'],
+  ['pranavis', 'Pranavi’s Samskriti F&B'],
+  ['praera', 'Praera Buildcon'],
+  ['rubrick', 'Rubrick Constructions'],
+  ['domicile', 'Domicile Design Studio'],
+  ['infinity', 'Infinity'],
+  ['kretish', 'Kretish Developer'],
+  ['phensta', 'Phensta Mattresses'],
+  ['tapstreet', 'TapStreet Brews']
+].map(([slug, name]) => ({ name, logo: 'assets/clients-24-logo-' + slug + '.png', url: '' }));
+for (const page of portfolio.pages || []) {
+  for (const section of page.sections || []) {
+    if (section.type === 'clients') { section.text = ''; section.initialCount = 100; }
+  }
+}
