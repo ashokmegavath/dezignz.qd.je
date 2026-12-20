@@ -344,3 +344,6 @@ const portfolio = {
   ]
 };
 /* PORTFOLIO_DATA_END */
+
+// Show clients with uploaded logos first.
+portfolio.clients.sort((a, b) => Number(Boolean(b.logo)) - Number(Boolean(a.logo)));
