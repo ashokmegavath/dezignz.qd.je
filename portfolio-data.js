@@ -365,3 +365,10 @@ for (const page of portfolio.pages || []) {
     if (section.type === 'clients') { section.text = ''; section.initialCount = 100; }
   }
 }
+
+// Additional client logo artwork.
+portfolio.clients.push(
+  { name: 'SVC', logo: 'assets/clients-24-logo-svc.png', url: '' },
+  { name: 'Nine O Nine', logo: 'assets/clients-24-logo-nine-o-nine.png', url: '' },
+  { name: 'By The Bottle', logo: 'assets/clients-24-logo-by-the-bottle.png', url: '' }
+);
