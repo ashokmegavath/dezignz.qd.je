@@ -4,7 +4,8 @@ const portfolio = {
   "settings": {
     "name": "Ashok Megavath ",
     "brandName": "Dezignz",
-    "logo": "settings-logo-8d32611be46c.png",
+    "logo": "assets/settings-logo-8d32611be46c.png",
+    "font": "Arial",
     "fontFile": "",
     "fontName": "My custom font",
     "bodySize": 16,
