@@ -327,16 +327,6 @@ const portfolio = {
           "navLabel": "Contact",
           "showInNav": true,
           "accentDot": true
-        },
-        {
-          "id": "section",
-          "type": "text",
-          "title": "New section",
-          "kicker": "",
-          "text": "",
-          "showInNav": false,
-          "navLabel": "",
-          "items": []
         }
       ],
       "browserTitle": "Design with Ashok"
