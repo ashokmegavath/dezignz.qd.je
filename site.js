@@ -6,6 +6,7 @@ const paths={
  mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>',
  pin:'<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',
  instagram:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.1" stroke-width="3"/>',
+ linkedin:'<path d="M5 9v10M5 5v.1M10 19V9m0 4a4 4 0 0 1 8 0v6" stroke-width="2.5"/>',
  youtube:'<rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 6 3-6 3Z" fill="currentColor" stroke="none"/>',
  shape:'<circle cx="9" cy="9" r="6"/><path d="M10 16h11v5H10Z"/>',
  grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
@@ -126,7 +127,7 @@ function contact(){
  const c=portfolio.contact||{},wrap=el('div'),grid=el('div','contact-grid');
  function row(symbol,label,value,href){if(!value)return;const item=el('div','contact-item'),body=el('div');body.append(el('small','',label));if(href){const a=el('a','',value);a.href=href;body.append(a)}else body.append(el('span','',value));append(item,icon(symbol),body);grid.append(item)}
  const phone=[c.countryCode,c.phone].filter(Boolean).join(' ');row('phone',c.phoneLabel||'Call me',phone,phone?'tel:'+phone.replace(/[^+0-9]/g,''):'');row('mail',c.emailLabel||'Email',c.email,c.email?'mailto:'+c.email:'');row('pin',c.addressLabel||'Location',c.address,'');wrap.append(grid);
- const social=el('div','social-row');for(const [key,label] of [['instagram','Instagram'],['youtube','YouTube']]){const u=url(c[key]);if(u){const a=el('a','social-icon');a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',label);append(a,icon(key));social.append(a)}else if(key==='youtube'){const a=el('span','social-icon');a.setAttribute('aria-label','YouTube link not set');a.setAttribute('aria-disabled','true');a.title='YouTube link not set';append(a,icon(key));social.append(a)}}wrap.append(social);return wrap;
+ const social=el('div','social-row');for(const [key,label] of [['instagram','Instagram'],['linkedin','LinkedIn'],['youtube','YouTube']]){const u=url(c[key]);if(u){const a=el('a','social-icon');a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',label);append(a,icon(key));social.append(a)}else if(key==='youtube'){const a=el('span','social-icon');a.setAttribute('aria-label','YouTube link not set');a.setAttribute('aria-disabled','true');a.title='YouTube link not set';append(a,icon(key));social.append(a)}}wrap.append(social);return wrap;
 }
 function customItems(s,type){
  const grid=el('div',type==='gallery'?'gallery-grid':'custom-links');
