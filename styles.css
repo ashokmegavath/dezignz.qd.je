@@ -8,3 +8,7 @@
 #about .about-copy,.content-section .about-copy{font-weight:var(--about-body-weight,var(--body-weight));font-size:var(--about-body-size,clamp(21px,2.6vw,38px))}
 .content-section .about-image{width:var(--about-image-width,100%)}
 .about-grid>.section-heading{display:block}
+
+/* Client logo gallery */
+.clients-grid .client-card { min-height: 0; padding: 12px; }
+.clients-grid .client-card img { width: 100%; height: clamp(105px, 12vw, 165px); object-fit: contain; display: block; }
